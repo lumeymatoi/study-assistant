@@ -1,0 +1,107 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #f0fdf4;
+  color: #14532d;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+h1 {
+  color: #15803d;
+  text-align: center;
+}
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 2px solid #86efac;
+  border-radius: 8px;
+  font: inherit;
+}
+textarea:focus {
+  outline: none;
+  border-color: #16a34a;
+}
+button {
+  margin-top: 8px;
+  padding: 10px 20px;
+  border: 0;
+  border-radius: 6px;
+  background: #15803d;
+  color: white;
+  cursor: pointer;
+}
+button:hover { background: #166534; }
+button:disabled { opacity: .5; cursor: wait; }
+#result {
+  margin-top: 16px;
+  padding: 16px;
+  background: white;
+  border-left: 5px solid #16a34a;
+  border-radius: 8px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+#result:empty { display: none; }
+
+.correct { background: #bbf7d0; }
+.wrong { background: #fecaca; }
+
+.card {
+  border: 2px solid #16a34a;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 12px;
+  text-align: center;
+  cursor: pointer;
+}
+.card.flipped { background: #bbf7d0; }
+
+button {
+  margin: 8px 6px 0 0;
+  padding: 11px 24px;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #16a34a, #15803d);
+  color: white;
+  font: 600 15px system-ui, sans-serif;
+  box-shadow: 0 3px 8px rgba(21, 128, 61, .3);
+  cursor: pointer;
+  transition: transform .15s, box-shadow .15s;
+}
+button:hover {
+  background: linear-gradient(135deg, #15803d, #166534);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(21, 128, 61, .35);
+}
+button:active { transform: translateY(0); }
+button:disabled { opacity: .5; cursor: wait; transform: none; }
+
+#copy {
+  background: white;
+  color: #15803d;
+  border: 2px solid #16a34a;
+}
+#copy:hover { background: #dcfce7; }
+
+select {
+  margin: 8px 6px 8px 0;
+  padding: 9px 14px;
+  border: 2px solid #86efac;
+  border-radius: 999px;
+  background: white;
+  color: #14532d;
+  font: inherit;
+  cursor: pointer;
+}
+input[type="file"] { margin: 12px 0; }
+input[type="file"]::file-selector-button {
+  margin-right: 10px;
+  padding: 8px 16px;
+  border: 2px dashed #16a34a;
+  border-radius: 999px;
+  background: #dcfce7;
+  color: #14532d;
+  cursor: pointer;
+}
+hr { border: 0; border-top: 2px solid #bbf7d0; margin: 20px 0; }

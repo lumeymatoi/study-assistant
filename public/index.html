@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Study Assistant</title>
+  </head>
+  <body>
+  <h1>Study Assistant</h1>
+<select id="lang">
+  <option value="en">English</option>
+  <option value="pt">Português</option>
+  <option value="es">Español</option>
+</select>
+
+<input type="file" id="pdf" accept="application/pdf">
+<textarea id="text" rows="10" cols="40" placeholder="Paste your text here..."></textarea>
+<br>
+<button id="generate">Summary</button>
+
+<hr>
+
+<select id="count">
+  <option value="5">5 questions</option>
+  <option value="10">10 questions</option>
+</select>
+<select id="difficulty">
+  <option value="easy">Easy</option>
+  <option value="medium" selected>Medium</option>
+  <option value="hard">Hard</option>
+</select>
+<button id="quizButton">Quiz</button>
+<br>
+<button id="copy">Copy</button>
+<div id="result"></div>
+
+<script src="lang.js"></script>
+<script src="script.js"></script>
+  </body>
+</html>
